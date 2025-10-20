@@ -241,7 +241,7 @@ Submissions will be judged on:
 
 This challenge package is submitted to the Topcoder AI Problem Writing Challenge.
 
-**Author:** [Your Name]  
+**Author:** Harish Kumar S P
 **Difficulty:** Hard  
 **Category:** API Development, Data Engineering, AI Prompt Engineering  
 **Estimated Completion Time:** 1-2 hours for advanced developers
