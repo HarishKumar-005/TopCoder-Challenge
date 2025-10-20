@@ -1,6 +1,13 @@
 from pydantic import BaseModel, EmailStr, Field
 
 
+class RawTextInput(BaseModel):
+    """
+    The expected input JSON payload.
+    """
+    raw_text: str
+
+
 class SanitizedUser(BaseModel):
     """
     Pydantic model representing a sanitized user data structure.

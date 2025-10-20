@@ -1,7 +1,6 @@
 # Multi-stage Dockerfile for Data Sanitizer API
 # This build strategy separates the build environment from the runtime environment
 # for a smaller, more secure final image.
-
 # ============================================
 # Stage 1: Builder - Install Dependencies
 # ============================================
@@ -17,7 +16,7 @@ COPY project_files/pyproject.toml .
 # This keeps dependencies isolated and makes them easy to copy
 RUN python -m venv /install/venv && \
     /install/venv/bin/pip install --upgrade pip && \
-    /install/venv/bin/pip install -e .
+    /install/venv/bin/pip install -e ".[dev]"
 
 # ============================================
 # Stage 2: Runtime - Slim Final Image
